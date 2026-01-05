@@ -1,0 +1,30 @@
+# Node
+node_modules/
+npm-debug.log*
+pnpm-lock.yaml
+
+# Expo / React Native
+.expo/
+dist/
+web-build/
+
+# Next.js
+.next/
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+.env
+venv/
+.env.local
+
+# Django
+db.sqlite3
+media/
+
+# Docker
+*.log
+
+# OS
+.DS_Store
